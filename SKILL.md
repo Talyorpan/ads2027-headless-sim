@@ -4,6 +4,8 @@ description: Drive Keysight ADS 2027 circuit simulation headlessly through the o
 license: MIT
 compatibility: Windows + Keysight ADS 2027 (bundled Python 3.14) with a valid license; a system Python 3 for the launcher and post-processing.
 metadata:
+  author: Zhenhang Zhang (School of Aeronautics and Astronautics, Zhejiang University)
+  repository: https://github.com/Talyorpan/ads2027-headless-sim
   version: "1.0"
 ---
 

@@ -1,5 +1,8 @@
 # ads2027-headless-sim
 
+**Author:** Zhenhang Zhang, School of Aeronautics and Astronautics, Zhejiang University  
+Email: 22624043@zju.edu.cn · ORCID: [0009-0003-8667-0485](https://orcid.org/0009-0003-8667-0485)
+
 Headless Keysight ADS 2027 circuit simulation from Python, packaged as an agent skill (Claude Code `SKILL.md` format) and usable as a plain Python toolkit.
 
 - Build schematics from a Python parts list, with a per-pin netlist check
@@ -37,12 +40,18 @@ Then read `SKILL.md` and `references/pitfalls.md`.
 
 Scripts create scratch cells named `adsk_*` and rebuild them from scratch each time; do not point them at cells you edit by hand.
 
+## Citation
+If this toolkit helps your work, please cite it (GitHub "Cite this repository" button, or `CITATION.cff`):
+> Zhenhang Zhang, *ads2027-headless-sim: headless Keysight ADS 2027 circuit simulation from Python*, 2026. https://github.com/Talyorpan/ads2027-headless-sim
+
 ## License
-MIT. ADS, keysight.ads and device models are products of their respective owners and are not included.
+MIT, Copyright (c) 2026 Zhenhang Zhang. ADS, keysight.ads and device models are products of their respective owners and are not included.
 
 ---
 
 ## 中文说明
+
+作者：Zhenhang Zhang（浙江大学航空航天学院），邮箱 22624043@zju.edu.cn，ORCID [0009-0003-8667-0485](https://orcid.org/0009-0003-8667-0485)。
 
 用 Python 无头调用 Keysight ADS 2027 做电路仿真，可作为 agent skill（Claude Code 的 `SKILL.md` 格式）使用，也可以当普通 Python 工具包用。
 
