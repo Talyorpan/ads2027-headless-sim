@@ -1,0 +1,6 @@
+scripts/adsk_config.json
+__pycache__/
+*.pyc
+de_sim.cfg
+hpeesofsim.cfg
+*_sparams.csv
